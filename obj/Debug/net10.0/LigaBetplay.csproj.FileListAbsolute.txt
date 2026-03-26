@@ -1,0 +1,14 @@
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.AssemblyInfoInputs.cache
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.AssemblyInfo.cs
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.csproj.CoreCompileInputs.cache
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\bin\Debug\net10.0\LigaBetplay.exe
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\bin\Debug\net10.0\LigaBetplay.deps.json
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\bin\Debug\net10.0\LigaBetplay.runtimeconfig.json
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\bin\Debug\net10.0\LigaBetplay.dll
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\bin\Debug\net10.0\LigaBetplay.pdb
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.dll
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\refint\LigaBetplay.dll
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.pdb
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\LigaBetplay.genruntimeconfig.cache
+C:\Users\amari\OneDrive\Documents\C#\LigaBetplay\obj\Debug\net10.0\ref\LigaBetplay.dll
