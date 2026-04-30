@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\amari\\OneDrive\\Documents\\C#\\LigaBetplay\\LigaBetplay.csproj",
+      "projectUniqueName": "P:\\Campuslands\\ligabetplay\\LigaBetplay.csproj",
       "projectName": "LigaBetplay",
-      "projectPath": "C:\\Users\\amari\\OneDrive\\Documents\\C#\\LigaBetplay\\LigaBetplay.csproj",
+      "projectPath": "P:\\Campuslands\\ligabetplay\\LigaBetplay.csproj",
       "packagesPath": "C:\\Users\\amari\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\amari\\OneDrive\\Documents\\C#\\LigaBetplay\\obj\\",
+      "outputPath": "P:\\Campuslands\\ligabetplay\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\amari\\AppData\\Roaming\\NuGet\\NuGet.Config"

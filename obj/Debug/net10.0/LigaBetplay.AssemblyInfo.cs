@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LigaBetplay")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cfc06a966c02865da354e6e6180c161a6156076")]
 [assembly: System.Reflection.AssemblyProductAttribute("LigaBetplay")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LigaBetplay")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
